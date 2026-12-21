@@ -337,3 +337,41 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
 .ticker{background:#ff4d4d;color:#160f12}
 .modal{border-color:#397b55}.modal input:focus{border-color:#55d98b}
 @media(max-width:760px){.topbar.menu-open nav,.topbar.menu-open .nav-actions{background:#121d17}}
+
+
+/* Hero visual: a meaningful preview of the coached weekly plan */
+.plan-visual{height:500px;display:grid;place-items:center;isolation:isolate;overflow:visible}
+.plan-orbit{position:absolute;border:1px solid #55d98b35;border-radius:50%;pointer-events:none}
+.plan-orbit.orbit-a{width:440px;height:350px;transform:rotate(-28deg)}
+.plan-orbit.orbit-b{width:500px;height:410px;transform:rotate(32deg);border-color:#ff4d4d30}
+.plan-card{position:relative;z-index:1;width:min(420px,88%);padding:24px;background:linear-gradient(145deg,#1d2822,#12171a 75%);border:1px solid #55d98b55;border-radius:16px;box-shadow:0 30px 90px #000b,0 0 60px #55d98b12;transform:rotate(-2deg)}
+.plan-card-head,.plan-card-foot,.plan-progress-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.plan-card-head{font-size:8px;letter-spacing:1.5px;font-weight:800;color:#aab9af}
+.plan-live{color:#a0f0bd;display:flex;align-items:center;gap:6px}
+.plan-live i{width:6px;height:6px;border-radius:50%;background:#55d98b;box-shadow:0 0 10px #55d98b}
+.plan-title-row{display:flex;align-items:center;justify-content:space-between;margin:27px 0 24px}
+.plan-title-row small,.plan-target small{font-size:8px;letter-spacing:1.2px;color:#a0b2a6;font-weight:700}
+.plan-title-row h3{font:600 27px var(--display);letter-spacing:-1px;margin:7px 0 0}
+.plan-title-row h3 span{color:#55d98b}
+.plan-target{width:60px;height:60px;border:1px solid #55d98b65;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#193b2b}
+.plan-target b{font:600 22px var(--display);color:#a0f0bd;line-height:1}
+.plan-target small{font-size:7px;margin-top:4px}
+.plan-progress-head{font-size:9px;color:#a9b5ac;letter-spacing:.8px;font-weight:700}
+.plan-progress-head b{color:#a0f0bd;font-size:12px;letter-spacing:0}
+.plan-progress-head em{font-style:normal;color:#a9b5ac;font-size:9px;font-weight:500}
+.plan-progress{height:6px;border-radius:9px;background:#303b34;margin:10px 0 18px;overflow:hidden}
+.plan-progress i{display:block;width:66.666%;height:100%;border-radius:9px;background:linear-gradient(90deg,#42c879,#8bf0b0);box-shadow:0 0 16px #55d98b55}
+.plan-session{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #ffffff12}
+.session-check,.session-number{width:29px;height:29px;flex:0 0 29px;border-radius:9px;display:grid;place-items:center;font-size:13px;font-weight:800}
+.session-check{background:#193b2b;color:#a0f0bd;border:1px solid #397b55}
+.session-number{background:#252a2d;color:#c1c9c3;font-size:10px}
+.plan-session>div{flex:1;min-width:0}
+.plan-session>div b{display:block;font-size:11px;color:#f3f7f3}
+.plan-session>div small{display:block;font-size:8px;letter-spacing:1px;color:#8f9c93;margin-top:4px}
+.session-state{font-size:7px;letter-spacing:1px;font-weight:800;color:#a0f0bd}
+.plan-session.next .session-state{color:#ff8585}
+.plan-card-foot{border-top:1px solid #ffffff12;padding-top:15px;margin-top:7px;font-size:7px;letter-spacing:.8px;color:#829188}
+.plan-float{position:absolute;z-index:2;right:-4px;bottom:47px;display:flex;align-items:center;gap:10px;padding:12px 15px;background:#202a24;border:1px solid #55d98b65;border-radius:10px;box-shadow:0 15px 40px #0009}
+.plan-float-icon{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#55d98b;color:#0c1510;font-weight:900}
+.plan-float b,.plan-float small{display:block}.plan-float b{font-size:10px}.plan-float small{font-size:8px;color:#a0b2a6;margin-top:3px}
+@media(max-width:760px){.plan-visual{height:350px;margin-top:22px}.plan-card{width:calc(100% - 12px);padding:18px;transform:none}.plan-title-row{margin:19px 0}.plan-title-row h3{font-size:23px}.plan-float{right:-2px;bottom:3px;padding:9px 11px}.plan-orbit.orbit-a{width:300px;height:250px}.plan-orbit.orbit-b{width:340px;height:280px}}
