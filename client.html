@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c0d10"><meta name="description" content="Your personal gFit training space: evidence-informed workouts, coaching and measurable progress.">
+<meta name="theme-color" content="#0c0d10"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/gfit-icon.svg"><meta name="description" content="Your personal gFit training space: evidence-informed workouts, coaching and measurable progress.">
 <title>Your training space — gFit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -18,8 +18,11 @@
 <article class="stat-card"><div class="stat-label">THIS WEEK</div><div class="stat-value"><span id="week-count">0</span><small>sessions</small><span class="stat-symbol">↗</span></div><p>Completed workouts this week</p></article>
 <article class="stat-card"><div class="stat-label">YOUR GOAL</div><div class="goal-value" id="goal-value">Add your goal</div><p id="goal-caption">Your coach can tailor your plan around it.</p></article>
 </section>
+<section class="install-card dashboard-install" id="client-install-card"><div><div class="eyebrow">YOUR gFIT, ONE TAP AWAY</div><h2>Add gFit to your home screen<span>.</span></h2><p>Open your workouts and daily plan just like an app.</p></div><div class="install-actions"><button class="btn btn-lime" id="client-install-btn">Add to home screen ↗</button><span class="install-help" id="client-install-help">iPhone: Safari Share → Add to Home Screen. Android: browser menu → Install app.</span></div></section>
 <section class="main-grid">
 <div class="primary-column">
+<article class="panel calendar-panel"><div class="panel-head"><div><div class="eyebrow">YOUR TRAINING CALENDAR</div><h2>Plan your month</h2></div><div class="calendar-nav"><button id="client-calendar-prev" aria-label="Previous month">‹</button><strong id="client-calendar-month">Month</strong><button id="client-calendar-next" aria-label="Next month">›</button></div></div><div class="calendar-weekdays"><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span><span>SUN</span></div><div class="client-calendar-grid" id="client-calendar-grid"></div><div class="calendar-day-agenda"><div class="eyebrow" id="calendar-selected-title">TODAY</div><div id="calendar-day-list"><p class="empty-copy">Your assigned sessions will appear here.</p></div></div></article>
+<article class="panel nutrition-panel"><div class="panel-head"><div><div class="eyebrow">YOUR DAILY NUTRITION GUIDE</div><h2>Food with a plan</h2></div><span class="panel-date" id="nutrition-date"></span></div><div id="nutrition-content"><p class="empty-copy">Your coach has not added a nutrition plan for this date yet.</p></div></article>
 <article class="panel workout-panel">
 <div class="panel-head"><div><div class="eyebrow">YOUR COACHING PLAN</div><h2>Your session</h2></div><span class="panel-date" id="workout-date"></span></div>
 <div id="workout-content" class="workout-content"><div class="loading-line">Loading your plan…</div></div>
@@ -29,6 +32,7 @@
 <div class="week-strip" id="week-strip"></div>
 <div class="week-legend"><span><i class="legend-dot done"></i> Workout completed</span><span><i class="legend-dot today"></i> Today</span></div>
 </article>
+<article class="panel community-panel"><div class="panel-head"><div><div class="eyebrow">THE gFIT COMMUNITY</div><h2>Consistency, together</h2></div><span class="mini-tag">OPT-IN</span></div><p class="community-intro">Share your training streak with the people in your gFit circle. Only your chosen display name and workout stats appear.</p><label class="community-toggle"><input type="checkbox" id="community-opt-in"><span>Show me on the community leaderboard</span></label><label class="community-name-label">Display name<input id="community-name" maxlength="40" placeholder="How should the community know you?"></label><button class="outline-btn" id="save-community">Save community settings</button><p class="inline-status" id="community-status" aria-live="polite"></p><div class="leaderboard-heading"><b>gFit streak board</b><small>Current consecutive-day streak</small></div><div id="leaderboard-list" class="leaderboard-list"><p class="empty-copy">Loading the community board…</p></div></article>
 <article class="panel messages-panel">
 <div class="panel-head"><div><div class="eyebrow">COACHING, TOGETHER</div><h2>Your coach</h2></div><span class="coach-name" id="coach-name">Your coach</span></div>
 <div class="message-list" id="message-list"><p class="empty-copy">Your coach messages will appear here.</p></div>
@@ -45,5 +49,5 @@
 <footer class="dash-footer"><span>gFit · TRAIN WITH SCIENCE. PROGRESS WITH PURPOSE.</span><a href="./index.html">Back to gFit ↗</a></footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./assets/supabase-config.js"></script><script src="./assets/client.js"></script>
+<script src="./assets/supabase-config.js"></script><script src="./assets/pwa.js"></script><script src="./assets/client.js"></script>
 </body></html>
