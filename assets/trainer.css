@@ -59,3 +59,17 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .exercise-search-wrap{min-width:0;flex:2}.exercise-search-wrap input{width:100%;min-width:0}.exercise-row .exercise-search{background:#111318;border:1px solid #373a43;border-radius:7px;padding:10px;color:#fff;font:12px var(--font)}
 .meal-rows{display:grid;gap:9px}.meal-row{display:grid;grid-template-columns:1fr 1.6fr 1fr 1fr 34px;gap:8px;align-items:center}.meal-row input{width:100%;min-width:0;background:#111318;border:1px solid #373a43;border-radius:7px;padding:10px;color:#fff;font:11px var(--font)}.nutrition-builder-panel{border-color:#633b3b}
 @media(max-width:760px){.meal-row{grid-template-columns:1fr 1fr}.meal-row .meal-foods{grid-column:span 2}.meal-row button{justify-self:end}.exercise-row{grid-template-columns:minmax(0,1fr) 58px 62px 66px 30px}.exercise-search-wrap{grid-column:1/-1}.exercise-row .exercise-search{width:100%}}
+
+/* Consistent SVG icon system: identical rendering across desktop and mobile */
+.gfit-icon{display:inline-block;width:1em;height:1em;flex:0 0 auto;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-slot{display:inline-flex;align-items:center;justify-content:center}
+.menu-toggle .gfit-icon{width:22px;height:22px}
+.step-icon .gfit-icon{width:30px;height:30px}
+.ticker .gfit-icon,.preview-greeting .gfit-icon{width:14px;height:14px}
+.play .gfit-icon{width:18px;height:18px}
+.stat-symbol .gfit-icon{width:22px;height:22px}
+.calendar-nav button .gfit-icon{width:17px;height:17px}
+.empty-icon .gfit-icon{width:27px;height:27px}
+.agenda-status .gfit-icon{width:16px;height:16px}
+.leader-streak .gfit-icon{width:13px;height:13px;vertical-align:-.18em}
+.client-arrow .gfit-icon{width:16px;height:16px}
