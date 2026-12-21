@@ -1,0 +1,19 @@
+{
+  "name": "gFit — Personal Training",
+  "short_name": "gFit",
+  "description": "Evidence-informed training and nutrition support by Ganesh.",
+  "start_url": "./client.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0c0f",
+  "theme_color": "#ff4d4d",
+  "icons": [
+    {
+      "src": "./assets/gfit-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
