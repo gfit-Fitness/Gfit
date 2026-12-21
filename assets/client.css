@@ -104,3 +104,21 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .agenda-status .gfit-icon{width:16px;height:16px}
 .leader-streak .gfit-icon{width:13px;height:13px;vertical-align:-.18em}
 .client-arrow .gfit-icon{width:16px;height:16px}
+
+
+/* gFit semantic states: red encourages the next action; green celebrates completed work */
+:root{--gfit-action:#ff4d4d;--gfit-action-hover:#ff7070;--gfit-success:#42c879;--gfit-success-soft:#193b2b;--gfit-success-text:#9be8b8}
+.complete-btn,.message-form button{background:var(--gfit-action);color:#10120f}
+.complete-btn:hover,.message-form button:hover{background:var(--gfit-action-hover)}
+.complete-btn:disabled,.workout-card.is-completed .today-pill{background:var(--gfit-success-soft);border:1px solid #42c87955;color:var(--gfit-success-text)}
+.workout-card.is-completed{background:linear-gradient(120deg,#183326,#171f1b);border-color:#42c87966}
+.workout-card.is-completed .complete-btn:disabled{background:#204b35;color:#b6f3ca;border:1px solid #42c87955}
+.day-cell.completed .day-number{background:var(--gfit-success-soft);color:var(--gfit-success-text)}
+.day-cell.today .day-number{background:var(--gfit-action);color:#10120f}
+.legend-dot.done{background:var(--gfit-success)}
+.client-calendar-day.has-completed:after{color:var(--gfit-success-text)}
+.client-calendar-day.has-completed i{background:var(--gfit-success)}
+.agenda-status.done{background:var(--gfit-success-soft);color:var(--gfit-success-text)}
+.weekly-encouragement{margin:14px 0 0;color:#a9b5a9;font-size:11px;line-height:1.65}
+.leader-streak{color:var(--gfit-success-text)}
+.inline-status.success,.status.success{color:var(--gfit-success-text)}
