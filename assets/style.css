@@ -403,3 +403,26 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
   .hero h1 .science-word,.hero h1 .science-word:after{animation:none!important}
   .hero h1 .science-word:after{transform:scaleX(1)}
 }
+
+
+/* CAVE identity — ancient foundations, modern science */
+:root{--lime:#e65a4f;--gfit-green:#e65a4f;--gfit-green-bright:#ff9a82;--gfit-green-deep:#48221e;--gfit-green-soft:#2a1b19;--cave-stone:#c8b8a2;--cave-rust:#d65a49}
+body{background:radial-gradient(ellipse at 78% 8%,#6d302522 0,transparent 35%),radial-gradient(ellipse at 8% 55%,#b79a7810 0,transparent 35%),#0c0d0f}
+.topbar{background:#0c0d0fe8}.brand-mark{background:var(--cave-rust);color:#fff;border-radius:5px 5px 11px 11px;box-shadow:0 0 25px #d65a4933}
+.dot,.lime-text,h1 span,h2 span{color:var(--cave-rust)}
+.hero:after{content:"";position:absolute;z-index:-1;right:7%;top:15%;width:390px;height:390px;border:1px solid #c8b8a218;border-radius:48% 52% 42% 58%;transform:rotate(-24deg);box-shadow:inset 0 0 80px #c8b8a208,0 0 90px #d65a4908;pointer-events:none}
+.hero h1 .science-word{color:#e87966;text-shadow:0 0 28px #d65a4920}
+.hero h1 .science-word:after{background:linear-gradient(90deg,transparent,#e87966,#d8bda5,transparent);filter:drop-shadow(0 0 7px #d65a4980)}
+.plan-card{background:linear-gradient(145deg,#29231f,#141518 78%);border-color:#c8b8a244;box-shadow:0 30px 90px #000b,0 0 55px #d65a4910}
+.plan-orbit{border-color:#c8b8a226}.plan-orbit.orbit-b{border-color:#d65a4930}
+.ticker{background:#d65a49;color:#160f10}.ticker .gfit-icon{color:#2b1715}
+.origin-section{display:grid;grid-template-columns:.75fr 1fr;gap:80px;align-items:center;padding-top:105px;padding-bottom:110px;border-bottom:1px solid #ffffff12}
+.origin-mark{height:330px;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 70%,#9a563522,transparent 60%)}
+.origin-mark:before{content:"";position:absolute;width:245px;height:285px;border:1px solid #c8b8a255;border-radius:50% 50% 7px 7px/55% 55% 7px 7px;box-shadow:0 0 70px #d65a4912,inset 0 -30px 60px #d65a4910}
+.origin-mark:after{content:"C";font:700 155px var(--display);letter-spacing:-15px;color:#d9c8b0;text-shadow:0 12px 50px #d65a4933;transform:translateX(-5px)}
+.origin-mark span{position:absolute;width:175px;height:215px;border:1px solid #d65a4955;border-bottom:0;border-radius:50% 50% 0 0;top:58px}
+.origin-copy h2{font:600 clamp(42px,5vw,58px)/1.02 var(--display);letter-spacing:-3px;margin:18px 0}.origin-copy h2 span{color:#d9a18d}.origin-copy p{max-width:550px;color:var(--muted);font-size:14px;line-height:1.95}.origin-triad{display:flex;align-items:center;gap:13px;margin-top:27px;font:700 9px var(--display);letter-spacing:2px;color:#d9c8b0}.origin-triad i{width:4px;height:4px;border-radius:50%;background:#d65a49}
+.feature-band{background:linear-gradient(115deg,#241a18,#151719 70%)}.dashboard-preview{border-color:#8b584955;background:linear-gradient(145deg,#1c1c1c,#111316)}
+.join-section{background:#d65a49;color:#170f0e}.join-section .eyebrow{color:#311815}.join-section p,.join-inner>small{color:#3c211d}.join-section h2 span{color:#f8e9d9}
+.btn-lime{background:#d65a49;color:#fff}.btn-lime:hover{background:#ed7562}.ticker{background:#d65a49}
+@media(max-width:760px){.origin-section{grid-template-columns:1fr;gap:18px;padding-top:65px;padding-bottom:70px}.origin-mark{height:230px;order:0}.origin-mark:before{width:180px;height:205px}.origin-mark:after{font-size:112px}.origin-mark span{width:130px;height:150px;top:42px}.origin-copy h2{font-size:43px}}
