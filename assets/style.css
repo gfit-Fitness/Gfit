@@ -306,3 +306,34 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
 .mini-icon,.streak-icon{background:var(--gfit-success-soft);color:var(--gfit-success-text)}
 .preview-pill{color:var(--gfit-success-text);border-color:#42c87955}.week-dots .active{background:var(--gfit-success);color:#10120f}
 .ticker{background:var(--gfit-action)}.play{background:var(--gfit-action)}
+
+
+/* gFit green-forward visual system: progress and momentum */
+:root{--lime:#55d98b;--gfit-green:#55d98b;--gfit-green-bright:#8bf0b0;--gfit-green-deep:#173b2b;--gfit-green-soft:#1c3328}
+.brand-mark{background:var(--gfit-green);color:#0c1510}
+.dot,.lime-text,h1 span,h2 span{color:var(--gfit-green)}
+.proof-mark{border-color:#55d98b80;box-shadow:0 0 25px #55d98b20}.proof-mark span{color:var(--gfit-green)}
+.hero-glow{background:#55d98b20}
+.orbit{border-color:#55d98b2b}
+.data-panel{border-color:#55d98b45;box-shadow:0 30px 90px #000a,0 0 55px #55d98b12}
+.data-panel-head span{color:var(--gfit-green-bright)}
+.data-grid:after{background:radial-gradient(ellipse at center,#55d98b18,transparent 65%)}
+.chart-bars i,.chart-bars i:nth-child(2n){background:linear-gradient(180deg,#8bf0b0,#278b5a);box-shadow:0 0 18px #55d98b20}
+.data-metrics span{color:#c6f5d6}
+.stat-float{border-color:#55d98b45}.mini-icon,.streak-icon{background:#193b2b;color:#8bf0b0}
+.preview-pill{color:#8bf0b0;border-color:#397b55;background:#173326}
+.preview-greeting b{color:#8bf0b0}
+.preview-stats>div{background:#19251f;border:1px solid #294b38}
+.preview-stats em{color:#8bcba4}
+.week-dots .active{background:#55d98b;color:#0c1510}
+.coach-art.method-art{background:radial-gradient(circle at center,#203d2e,#111318 70%);border-color:#3e805a}
+.method-ring{border-color:#55d98b55}.method-core{border-color:#55d98b;box-shadow:0 0 55px #55d98b25}.method-core span{color:#8bf0b0}
+.method-tag{background:#183326;border-color:#397b55;color:#a7f0c0}
+.coach-points b{color:#8bf0b0}
+.principle-line span{color:#8bf0b0}
+.join-section{background:#55d98b;color:#0c1510}.join-section .eyebrow{color:#183b2b}.join-section p{color:#204b35}.join-inner>small{color:#204b35}
+.join-section h2 span{color:#fff}
+.btn-lime{background:#ff4d4d;color:#fff}.btn-lime:hover{background:#ff7070}
+.ticker{background:#ff4d4d;color:#160f12}
+.modal{border-color:#397b55}.modal input:focus{border-color:#55d98b}
+@media(max-width:760px){.topbar.menu-open nav,.topbar.menu-open .nav-actions{background:#121d17}}
