@@ -2,46 +2,47 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10120f"><meta name="description" content="Your gFit training dashboard.">
-<title>My dashboard — gFit</title>
+<meta name="theme-color" content="#0c0d10"><meta name="description" content="Your personal gFit training space: evidence-informed workouts, coaching and measurable progress.">
+<title>Your training space — gFit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/client.css">
 </head>
 <body>
-<header class="dash-topbar"><a class="brand" href="./index.html"><span class="brand-mark">g</span>fit<span class="dot">.</span></a><div class="top-right"><span class="member-label">CLIENT SPACE</span><button class="avatar" id="avatar-initials" aria-label="Your profile">G</button><button class="signout" id="signout">Sign out ↗</button></div></header>
+<header class="dash-topbar"><a class="brand" href="./index.html"><span class="brand-mark">g</span>fit<span class="dot">.</span></a><div class="top-right"><span class="member-label">YOUR PERSONAL TRAINING SPACE</span><button class="avatar" id="avatar-initials" aria-label="Your profile">G</button><button class="signout" id="signout">Sign out ↗</button></div></header>
 <main class="dashboard">
-<section class="welcome-row"><div><div class="eyebrow"><span class="pulse"></span> YOUR TRAINING SPACE</div><h1>Let's move, <span id="client-name">athlete</span><span class="accent">.</span></h1><p class="subtle" id="today-label">Your plan, progress and coach — all in one place.</p></div><div class="date-chip" id="date-chip">TODAY</div></section>
+<section class="welcome-row"><div><div class="eyebrow"><span class="pulse"></span> YOUR gFIT TRAINING SPACE</div><h1>Welcome back, <span id="client-name">athlete</span><span class="accent">.</span></h1><p class="subtle" id="today-label">Your training, progress and coaching — connected in one place.</p></div><div class="date-chip" id="date-chip">TODAY</div></section>
+<section class="dashboard-principle"><div class="principle-copy"><span>THE gFIT METHOD</span><b>Understand your body. Train with intention. Review your progress.</b></div><div class="principle-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></section>
 <section class="stat-grid">
-<article class="stat-card"><div class="stat-label">CURRENT STREAK</div><div class="stat-value"><span id="streak-count">0</span><small>days</small><span class="stat-symbol">✳</span></div><p id="streak-caption">Your next session starts a new streak.</p></article>
+<article class="stat-card"><div class="stat-label">CONSISTENCY STREAK</div><div class="stat-value"><span id="streak-count">0</span><small>days</small><span class="stat-symbol">✳</span></div><p id="streak-caption">Your next session starts a new streak.</p></article>
 <article class="stat-card"><div class="stat-label">THIS WEEK</div><div class="stat-value"><span id="week-count">0</span><small>sessions</small><span class="stat-symbol">↗</span></div><p>Completed workouts this week</p></article>
 <article class="stat-card"><div class="stat-label">YOUR GOAL</div><div class="goal-value" id="goal-value">Add your goal</div><p id="goal-caption">Your coach can tailor your plan around it.</p></article>
 </section>
 <section class="main-grid">
 <div class="primary-column">
 <article class="panel workout-panel">
-<div class="panel-head"><div><div class="eyebrow">ON THE PLAN</div><h2>Today's workout</h2></div><span class="panel-date" id="workout-date"></span></div>
+<div class="panel-head"><div><div class="eyebrow">YOUR COACHING PLAN</div><h2>Your session</h2></div><span class="panel-date" id="workout-date"></span></div>
 <div id="workout-content" class="workout-content"><div class="loading-line">Loading your plan…</div></div>
 </article>
 <article class="panel week-panel">
-<div class="panel-head"><div><div class="eyebrow">SHOW UP, ONE DAY AT A TIME</div><h2>Your week</h2></div><span class="week-total" id="week-total">0 / 7 days</span></div>
+<div class="panel-head"><div><div class="eyebrow">YOUR WEEK IN REVIEW</div><h2>Your week</h2></div><span class="week-total" id="week-total">0 / 7 days</span></div>
 <div class="week-strip" id="week-strip"></div>
 <div class="week-legend"><span><i class="legend-dot done"></i> Workout completed</span><span><i class="legend-dot today"></i> Today</span></div>
 </article>
 <article class="panel messages-panel">
-<div class="panel-head"><div><div class="eyebrow">STAY CONNECTED</div><h2>Coach corner</h2></div><span class="coach-name" id="coach-name">Your coach</span></div>
+<div class="panel-head"><div><div class="eyebrow">COACHING, TOGETHER</div><h2>Your coach</h2></div><span class="coach-name" id="coach-name">Your coach</span></div>
 <div class="message-list" id="message-list"><p class="empty-copy">Your coach messages will appear here.</p></div>
 <form class="message-form" id="message-form"><input id="message-input" maxlength="1200" placeholder="Send your coach a message…" aria-label="Message to coach" required><button type="submit" id="send-message">Send ↗</button></form>
 <p class="inline-status" id="message-status" aria-live="polite"></p>
 </article>
 </div>
 <aside class="side-column">
-<article class="panel profile-panel"><div class="eyebrow">YOUR BASELINE</div><h2>Profile snapshot</h2><div class="metric-row"><span>Weight</span><b id="weight-value">—</b></div><div class="metric-row"><span>Height</span><b id="height-value">—</b></div><div class="metric-row"><span>Activity</span><b id="activity-value">—</b></div><div class="metric-row"><span>Food preference</span><b id="diet-value">—</b></div><a class="text-link" href="./onboarding.html">Edit my profile ↗</a></article>
+<article class="panel profile-panel"><div class="eyebrow">YOUR STARTING POINT</div><h2>Your profile</h2><div class="metric-row"><span>Weight</span><b id="weight-value">—</b></div><div class="metric-row"><span>Height</span><b id="height-value">—</b></div><div class="metric-row"><span>Activity</span><b id="activity-value">—</b></div><div class="metric-row"><span>Food preference</span><b id="diet-value">—</b></div><a class="text-link" href="./onboarding.html">Edit my profile ↗</a></article>
 <article class="quote-panel"><div class="quote-mark">“</div><blockquote id="quote-text">Small steps, repeated daily, create remarkable change.</blockquote><p id="quote-author">— gFit</p></article>
-<article class="panel next-panel"><div class="eyebrow">KEEP THE MOMENTUM</div><h2>Consistency over perfection.</h2><p>Every completed session is a vote for the stronger version of you. Focus on the next step, not the whole staircase.</p></article>
+<article class="panel next-panel"><div class="eyebrow">THE LONG GAME</div><h2>Progress takes consistency.</h2><p>Every completed session is a vote for the stronger version of you. Focus on the next step, not the whole staircase.</p></article>
 </aside>
 </section>
-<footer class="dash-footer"><span>gFit · YOUR FITNESS. YOUR PACE.</span><a href="./index.html">Back to gFit ↗</a></footer>
+<footer class="dash-footer"><span>gFit · TRAIN WITH SCIENCE. PROGRESS WITH PURPOSE.</span><a href="./index.html">Back to gFit ↗</a></footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="./assets/supabase-config.js"></script><script src="./assets/client.js"></script>
