@@ -122,3 +122,28 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .weekly-encouragement{margin:14px 0 0;color:#a9b5a9;font-size:11px;line-height:1.65}
 .leader-streak{color:var(--gfit-success-text)}
 .inline-status.success,.status.success{color:var(--gfit-success-text)}
+
+
+/* Green-forward client experience: visible progress, calm focus, clear actions */
+:root{--gfit-green:#55d98b;--gfit-green-bright:#a0f0bd;--gfit-green-soft:#193b2b;--gfit-green-wash:#14271d}
+.brand-mark{background:var(--gfit-green);color:#0c1510}
+.dashboard-principle{border-color:#397b55;background:linear-gradient(110deg,#183326,#17191f)}
+.principle-mark,.principle-icon{color:var(--gfit-green-bright)}
+.stat-card{border-color:#ffffff12}
+.stat-card .stat-symbol,.stat-card .stat-icon{color:var(--gfit-green-bright)}
+.stat-card strong{color:#f2fff6}
+.weekly-encouragement,.weekly-summary .positive,.progress-positive{color:var(--gfit-green-bright)}
+.workout-card.is-completed,.workout-card.completed{background:linear-gradient(120deg,#193b2b,#171f1a);border-color:#397b55}
+.workout-card.is-completed .workout-status,.workout-card.completed .workout-status{color:var(--gfit-green-bright)}
+.workout-card.is-completed button,.workout-card.completed button,.completion-state,.completed-badge{background:var(--gfit-green);color:#0c1510;border-color:var(--gfit-green)}
+.day-cell.completed,.client-calendar-day.has-completed{border-color:#397b55}
+.day-cell.completed:after,.client-calendar-day.has-completed:after{color:#8bf0b0}
+.day-cell.has-workout:before,.client-calendar-day.has-workout i{background:#55d98b}
+.streak-icon,.streak-badge,.leader-streak{background:#193b2b;color:#a0f0bd}
+.agenda-status.done{background:#193b2b;color:#a0f0bd;border:1px solid #397b55}
+.nutrition-panel,.community-panel{border-color:#294b38}
+.community-panel .opt-in,.community-panel .leader-rank{color:#8bf0b0}
+.calendar-day-agenda .done,.meal-status.done{color:#8bf0b0}
+.install-card{background:linear-gradient(110deg,#183326,#17191f);border-color:#397b55}
+.install-card h2 span{color:#8bf0b0}
+.client-calendar-day.selected{background:#ff4d4d;color:#101116}
