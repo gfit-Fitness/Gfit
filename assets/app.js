@@ -15,12 +15,13 @@ form.addEventListener('submit',async e=>{
    const {data,error}=await supabaseClient.auth.signUp({email,password,options:{data:{phone:phoneField.value.trim()}}});
    if(error)throw error;
    note.textContent=data.session?'Account created. You are signed in. Your client dashboard is the next step.':'Account created. Check your email for a confirmation link, then log in here.';
-   note.style.color='var(--lime)';if(data.session)form.reset();
+   note.style.color='var(--lime)';if(data.session){form.reset();window.location.href='./onboarding.html';}
   }else{
    const {error}=await supabaseClient.auth.signInWithPassword({email,password});
    if(error)throw error;
-   note.textContent='You are signed in successfully. Your client dashboard is coming next.';
+   note.textContent='You are signed in. Opening your profile setup…';
    note.style.color='var(--lime)';
+   window.location.href='./onboarding.html';
   }
  }catch(error){note.textContent=error.message||'Something went wrong. Please try again.';note.style.color='#ff9a87';}
  finally{submit.disabled=false;submit.textContent=mode==='login'?'Log in ↗':'Create account ↗';}
