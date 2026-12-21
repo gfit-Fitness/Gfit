@@ -375,3 +375,31 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
 .plan-float-icon{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#55d98b;color:#0c1510;font-weight:900}
 .plan-float b,.plan-float small{display:block}.plan-float b{font-size:10px}.plan-float small{font-size:8px;color:#a0b2a6;margin-top:3px}
 @media(max-width:760px){.plan-visual{height:350px;margin-top:22px}.plan-card{width:calc(100% - 12px);padding:18px;transform:none}.plan-title-row{margin:19px 0}.plan-title-row h3{font-size:23px}.plan-float{right:-2px;bottom:3px;padding:9px 11px}.plan-orbit.orbit-a{width:300px;height:250px}.plan-orbit.orbit-b{width:340px;height:280px}}
+
+
+/* Hero micro-interactions: bring the science message and coach identity to life */
+.hero h1 .science-word{
+  position:relative;display:inline-block;color:var(--gfit-green);
+  text-shadow:0 0 0 rgba(85,217,139,0);
+  animation:scienceGlow 4.8s ease-in-out 1.1s infinite;
+}
+.hero h1 .science-word:after{
+  content:"";position:absolute;left:0;right:0;bottom:-.055em;height:.075em;
+  border-radius:99px;background:linear-gradient(90deg,transparent 0%,var(--gfit-green) 22%,#c2ffd8 50%,var(--gfit-green) 78%,transparent 100%);
+  transform:scaleX(0);transform-origin:left;animation:scienceSweep 1.05s cubic-bezier(.2,.75,.25,1) .35s forwards;
+  filter:drop-shadow(0 0 7px #55d98b80);
+}
+.coach-name{color:var(--gfit-green-bright);font-weight:700;white-space:nowrap}
+@keyframes scienceSweep{to{transform:scaleX(1)}}
+@keyframes scienceGlow{
+  0%,75%,100%{text-shadow:0 0 0 rgba(85,217,139,0)}
+  84%{text-shadow:0 0 18px rgba(85,217,139,.28)}
+}
+@media(hover:hover){
+  .hero h1 .science-word{transition:filter .25s ease,transform .25s ease}
+  .hero h1 .science-word:hover{filter:brightness(1.18);transform:translateY(-2px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero h1 .science-word,.hero h1 .science-word:after{animation:none!important}
+  .hero h1 .science-word:after{transform:scaleX(1)}
+}
