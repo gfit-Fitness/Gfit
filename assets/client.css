@@ -90,3 +90,4 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .calendar-weekdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:12px 0 5px;text-align:center;color:#8d929e;font-size:8px;font-weight:800;letter-spacing:1px}
 .calendar-empty{min-height:48px}
 @media(max-width:760px){.calendar-weekdays{gap:4px;font-size:7px}.calendar-empty{min-height:38px}}
+.community-actions{display:flex;gap:9px;flex-wrap:wrap}.community-actions .outline-btn{margin-top:12px}@media(max-width:760px){.community-actions{flex-direction:column}.community-actions .outline-btn{width:100%}}
