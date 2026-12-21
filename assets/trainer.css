@@ -78,3 +78,24 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 /* Coach portal feedback states */
 :root{--gfit-action:#ff4d4d;--gfit-success:#42c879;--gfit-success-soft:#193b2b;--gfit-success-text:#9be8b8}
 .status{color:#aeb4a7}.status.success{color:var(--gfit-success-text)}.status.error{color:#ff9b8d}
+
+
+/* Trainer workspace: green communicates saved, assigned and completed work */
+:root{--gfit-green:#55d98b;--gfit-green-bright:#a0f0bd;--gfit-green-soft:#193b2b}
+.brand-mark{background:var(--gfit-green);color:#0c1510}
+.summary-card{border-color:#294b38}
+.summary-card strong{color:#eafff1}
+.summary-card small{color:#a0cbb0}
+.client-initial{background:#193b2b;color:#a0f0bd}
+.client-arrow{color:#8bf0b0}
+.mini-tag{color:#a0f0bd;background:#193b2b}
+.status.success{color:#a0f0bd}
+.calendar-day.has-workouts{box-shadow:inset 0 -2px 0 #55d98b}
+.calendar-day small{color:#8bf0b0}
+.calendar-day.selected{background:#193b2b;border-color:#55d98b}
+.calendar-day:hover{border-color:#55d98b80}
+.outline-btn{border-color:#55d98b70;color:#a0f0bd}
+.outline-btn:hover{background:#193b2b}
+.selected-workout .completed,.calendar-plan .done{color:#8bf0b0}
+.primary-btn{background:#ff4d4d;color:#fff}
+.exercise-row:focus-within,.inline-form input:focus,.workout-form input:focus,.workout-form select:focus,.workout-form textarea:focus,.exercise-form input:focus,.exercise-form textarea:focus,.exercise-row input:focus,.exercise-row select:focus{border-color:#55d98b80}
