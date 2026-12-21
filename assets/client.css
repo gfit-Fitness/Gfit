@@ -28,3 +28,47 @@ body{background:radial-gradient(ellipse at 82% 0%,#321a201c,transparent 38%),var
 @media(max-width:800px){.dashboard-principle{padding:14px 16px}.side-column{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.dash-topbar{height:66px}.welcome-row{padding:39px 0 22px}.welcome-row h1{font-size:37px;letter-spacing:-2px}.dashboard-principle{align-items:flex-start}.principle-copy b{font-size:12px;line-height:1.5}.principle-mark{gap:3px}.stat-grid{gap:9px}.stat-card{padding:16px 18px}.panel{padding:18px}.workout-card{padding:16px}.exercise-list li{align-items:flex-start}.exercise-meta{max-width:38%}.dash-footer{gap:15px;line-height:1.5}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Mobile-first usability: thumb-friendly controls and single-column reading flow */
+html{scroll-padding-top:72px}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+@media(max-width:800px){
+  .dash-shell,.dashboard-shell,.client-shell{width:100%;max-width:none}
+  .dash-topbar{position:sticky;top:0;z-index:10;padding-left:16px;padding-right:16px;backdrop-filter:blur(14px)}
+  .dashboard-principle{gap:12px}
+  .side-column{grid-template-columns:1fr}
+  .panel,.stat-card,.workout-card,.quote-panel,.next-panel{min-width:0}
+  .exercise-list li{gap:12px}
+  .exercise-meta{max-width:45%;text-align:right}
+}
+@media(max-width:560px){
+  body{font-size:15px}
+  .dash-topbar{height:62px}
+  .welcome-row{padding:30px 0 18px}
+  .welcome-row h1{font-size:clamp(32px,9vw,39px);line-height:1.08}
+  .welcome-row p{font-size:13px;line-height:1.65}
+  .dashboard-principle{padding:14px;align-items:flex-start}
+  .principle-mark{flex-shrink:0}
+  .principle-copy{min-width:0}
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .stat-card{padding:14px 13px}
+  .stat-card strong{font-size:27px}
+  .panel{padding:16px}
+  .workout-card{padding:15px}
+  .workout-card h2{font-size:20px;line-height:1.25}
+  .exercise-list li{padding:12px 0;align-items:flex-start}
+  .exercise-meta{max-width:42%;font-size:11px;line-height:1.5}
+  .exercise-list button,.panel button,.message-form button{min-height:44px}
+  .message-form{display:flex;gap:8px}
+  .message-form input{min-width:0;min-height:46px;font-size:16px}
+  .message-form button{flex:0 0 auto;padding:0 14px}
+  .day-cell{min-height:42px}
+  .dash-footer{display:flex;flex-wrap:wrap;justify-content:space-between;padding:22px 0 calc(22px + env(safe-area-inset-bottom))}
+}
+@media(max-width:360px){
+  .stat-card{padding:12px 10px}
+  .stat-card strong{font-size:24px}
+  .panel{padding:13px}
+  .exercise-meta{max-width:38%}
+}
