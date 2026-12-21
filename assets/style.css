@@ -82,3 +82,150 @@ button,.btn,.text-link{touch-action:manipulation}
   .preview-stats>div{padding:12px}
 }
 @media(hover:none){.btn:hover{transform:none}}
+
+
+/* Purpose-built landing page mobile layout */
+@media (max-width: 760px) {
+  html, body { width:100%; overflow-x:hidden; }
+  body { font-size:15px; }
+  .wrap { width:auto; max-width:none; margin-left:20px; margin-right:20px; }
+  .topbar {
+    height:64px; padding:0 20px; position:sticky; top:0; z-index:30;
+    background:rgba(12,13,16,.96); backdrop-filter:blur(16px);
+  }
+  .brand { font-size:26px; }
+  .menu-toggle {
+    display:grid; place-items:center; width:44px; height:44px;
+    margin-right:-8px; border:1px solid #ffffff20; border-radius:8px;
+    background:#17191e; color:#fff; font-size:21px;
+  }
+  .topbar nav, .topbar .nav-actions { display:none; }
+  .topbar.menu-open nav {
+    display:flex; position:absolute; top:63px; left:0; right:0;
+    padding:14px 20px 8px; gap:0; flex-direction:column;
+    background:#15171d; border-bottom:1px solid #ffffff1a;
+  }
+  .topbar.menu-open nav a {
+    min-height:48px; display:flex; align-items:center;
+    border-bottom:1px solid #ffffff12; font-size:14px;
+  }
+  .topbar.menu-open .nav-actions {
+    display:flex; position:absolute; top:calc(63px + 3 * 49px + 8px);
+    left:0; right:0; padding:12px 20px 18px; gap:10px;
+    background:#15171d; border-bottom:1px solid #ffffff1a;
+  }
+  .topbar.menu-open .nav-actions .btn { flex:1; min-height:46px; padding:12px 10px; }
+
+  .hero {
+    display:flex; flex-direction:column; align-items:stretch; gap:0;
+    min-height:0; padding:43px 0 34px;
+  }
+  .hero-copy { width:100%; min-width:0; }
+  .hero .eyebrow { font-size:9px; letter-spacing:1.35px; line-height:1.5; }
+  .hero h1 {
+    max-width:100%; margin:20px 0 18px;
+    font-size:clamp(42px, 12.2vw, 58px); line-height:1.02;
+    letter-spacing:-2.6px; overflow-wrap:normal;
+  }
+  .hero h1 span { color:var(--lime); }
+  .hero-lede { max-width:36rem; margin:0; font-size:14px; line-height:1.75; }
+  .hero-actions { display:flex; flex-direction:column; align-items:stretch; gap:9px; margin-top:23px; }
+  .hero-actions .btn { width:100%; min-height:52px; }
+  .hero-actions .text-link { align-self:center; padding:12px; font-size:12px; }
+  .hero-proof { margin-top:22px; gap:11px; font-size:10px; }
+  .proof-mark { flex:0 0 34px; }
+
+  .hero-visual {
+    width:100%; height:260px; min-height:0; margin:27px 0 0;
+    overflow:hidden; border-radius:10px;
+  }
+  .data-grid { inset:0; background-size:26px 26px; }
+  .data-panel {
+    width:calc(100% - 34px); max-width:360px; padding:17px;
+    transform:none; border-radius:11px;
+  }
+  .data-panel-head { font-size:7px; letter-spacing:.9px; }
+  .data-panel-title { margin:17px 0 15px; font-size:23px; }
+  .chart-bars { height:88px; gap:7px; }
+  .data-metrics { gap:5px; margin-top:13px; }
+  .data-metrics span { font-size:7px; letter-spacing:.25px; }
+
+  .ticker { padding:13px 0; }
+  .ticker div { width:max-content; min-width:100%; text-align:left; font-size:9px; }
+  .section { padding:65px 0; }
+  .section-head { display:block; margin-bottom:28px; }
+  .section-head h2, .feature-layout h2, .coach-section h2 {
+    margin-top:13px; font-size:clamp(38px, 10vw, 48px);
+    line-height:1.04; letter-spacing:-2.3px;
+  }
+  .section-head>p { margin:17px 0 0; font-size:13px; line-height:1.8; }
+  .steps { display:grid; grid-template-columns:minmax(0,1fr); }
+  .steps article, .steps article+article {
+    min-height:0; padding:20px 0 22px; border-right:0;
+    border-bottom:1px solid var(--line);
+  }
+  .steps article:last-child { border-bottom:0; }
+  .step-icon { margin:15px 0 10px; }
+  .steps h3 { font-size:19px; }
+  .steps p { max-width:none; font-size:12px; line-height:1.8; }
+  .principle-line { display:flex; flex-direction:column; align-items:flex-start; gap:8px; margin-top:25px; padding:16px 0; }
+  .principle-line b { font-size:14px; line-height:1.5; }
+
+  .feature-band { padding:62px 0; }
+  .feature-layout, .coach-section { display:grid; grid-template-columns:minmax(0,1fr); gap:28px; }
+  .feature-layout p, .coach-section>div:last-child>p { font-size:13px; line-height:1.8; }
+  .feature-layout .btn { min-height:48px; }
+  .dashboard-preview { width:100%; min-width:0; padding:18px; transform:none; }
+  .preview-greeting { margin-top:25px; font-size:8px; }
+  .dashboard-preview h3 { font-size:24px; }
+  .preview-stats { gap:8px; }
+  .preview-stats>div { min-width:0; padding:12px; }
+  .preview-stats b { font-size:23px; }
+  .workout-preview { padding:13px; gap:8px; }
+  .workout-preview b { font-size:13px; }
+  .coach-art { width:100%; height:250px; min-width:0; order:0; }
+  .method-ring.ring-a { width:210px; height:160px; }
+  .method-ring.ring-b { width:250px; height:190px; }
+  .tag-one { left:18px; top:30px; }
+  .tag-two { right:16px; top:85px; }
+  .tag-three { bottom:25px; }
+  .coach-points div { gap:13px; font-size:11px; line-height:1.5; }
+
+  .join-section { padding:65px 20px; }
+  .join-section h2 { margin:18px 0; font-size:clamp(40px, 11vw, 56px); line-height:1; letter-spacing:-2.5px; }
+  .join-section p { font-size:13px; line-height:1.7; }
+  .join-inner>.btn { width:100%; min-height:52px; padding:15px; }
+  .join-inner>small { font-size:8px; line-height:1.7; letter-spacing:.5px; }
+
+  .footer {
+    height:auto; min-height:0; padding:25px 0 calc(25px + env(safe-area-inset-bottom));
+    display:grid; grid-template-columns:1fr 1fr; gap:15px 10px;
+    align-items:center; font-size:9px;
+  }
+  .footer .brand { grid-column:1; }
+  .footer>a:last-child { grid-column:2; justify-self:end; }
+  .footer>span { grid-column:1/-1; grid-row:2; line-height:1.7; }
+  .footer>a:nth-last-child(1) { grid-column:2; }
+
+  .modal-backdrop { padding:12px; align-items:end; }
+  .modal {
+    width:100%; max-height:calc(100dvh - 24px); overflow:auto;
+    padding:29px 21px calc(22px + env(safe-area-inset-bottom));
+    border-radius:14px 14px 8px 8px;
+  }
+  .modal input { min-height:48px; font-size:16px; }
+  .modal form .btn { min-height:50px; }
+}
+@media (max-width:380px) {
+  .wrap { margin-left:16px; margin-right:16px; }
+  .hero { padding-top:35px; }
+  .hero h1 { font-size:clamp(40px, 11.8vw, 46px); letter-spacing:-2.2px; }
+  .hero-visual { height:235px; }
+  .data-panel { width:calc(100% - 24px); padding:14px; }
+  .data-panel-title { font-size:21px; }
+  .data-metrics span { font-size:6px; }
+  .preview-stats b { font-size:21px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .chart-bars i { animation:none; }
+}
