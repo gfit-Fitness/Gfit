@@ -91,3 +91,16 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .calendar-empty{min-height:48px}
 @media(max-width:760px){.calendar-weekdays{gap:4px;font-size:7px}.calendar-empty{min-height:38px}}
 .community-actions{display:flex;gap:9px;flex-wrap:wrap}.community-actions .outline-btn{margin-top:12px}@media(max-width:760px){.community-actions{flex-direction:column}.community-actions .outline-btn{width:100%}}
+/* Consistent SVG icon system: identical rendering across desktop and mobile */
+.gfit-icon{display:inline-block;width:1em;height:1em;flex:0 0 auto;vertical-align:-.16em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-slot{display:inline-flex;align-items:center;justify-content:center}
+.menu-toggle .gfit-icon{width:22px;height:22px}
+.step-icon .gfit-icon{width:30px;height:30px}
+.ticker .gfit-icon,.preview-greeting .gfit-icon{width:14px;height:14px}
+.play .gfit-icon{width:18px;height:18px}
+.stat-symbol .gfit-icon{width:22px;height:22px}
+.calendar-nav button .gfit-icon{width:17px;height:17px}
+.empty-icon .gfit-icon{width:27px;height:27px}
+.agenda-status .gfit-icon{width:16px;height:16px}
+.leader-streak .gfit-icon{width:13px;height:13px;vertical-align:-.18em}
+.client-arrow .gfit-icon{width:16px;height:16px}
