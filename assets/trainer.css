@@ -73,3 +73,8 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .agenda-status .gfit-icon{width:16px;height:16px}
 .leader-streak .gfit-icon{width:13px;height:13px;vertical-align:-.18em}
 .client-arrow .gfit-icon{width:16px;height:16px}
+
+
+/* Coach portal feedback states */
+:root{--gfit-action:#ff4d4d;--gfit-success:#42c879;--gfit-success-soft:#193b2b;--gfit-success-text:#9be8b8}
+.status{color:#aeb4a7}.status.success{color:var(--gfit-success-text)}.status.error{color:#ff9b8d}
