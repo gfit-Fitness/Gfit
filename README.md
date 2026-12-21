@@ -26,7 +26,7 @@
 - Monthly workout calendar with date selection and scheduled-plan markers
 - Create workout assignments directly from a selected calendar date
 - Exercise prescriptions default to 3 sets × 15 reps and remain editable, including rest time
-- Starter exercise library seeded with 30 common strength, cardio, bodyweight and mobility movements
+- Exercise library seeded with 30 common strength, cardio, bodyweight and mobility movements\n- Five starter workout templates: beginner full body, upper body, lower body, bodyweight conditioning and mobility/recovery
 - Add custom exercises to the exercise library
 - New client profiles are automatically linked to the primary trainer; existing client profiles were linked during setup
 
