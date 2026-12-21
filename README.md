@@ -23,9 +23,12 @@
 - Trainer dashboard and client roster
 - Connect an existing client by their signup email
 - View linked client profile details and upcoming assignments
-- Create workout assignments by date
-- Select exercises from the exercise library and set sets, reps and rest
-- Add exercises to the shared exercise library
+- Monthly workout calendar with date selection and scheduled-plan markers
+- Create workout assignments directly from a selected calendar date
+- Exercise prescriptions default to 3 sets × 15 reps and remain editable, including rest time
+- Starter exercise library seeded with 30 common strength, cardio, bodyweight and mobility movements
+- Add custom exercises to the exercise library
+- New client profiles are automatically linked to the primary trainer; existing client profiles were linked during setup
 
 ## Trainer account setup
 
@@ -52,7 +55,7 @@ Do not add a trainer-role selector to the public signup form. Never expose the S
 
 ## Connect a client
 
-The client must first create a gFit account and complete onboarding. From the trainer dashboard, enter the email address used for that account and select **Add client**. The trainer can then view the client's profile and assign workouts.
+Clients who sign up are automatically added to the primary trainer's roster after their profile is created. Existing client accounts have also been linked. The **Add client** control remains available for manually connecting an existing account if needed.
 
 ## Architecture
 
