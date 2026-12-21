@@ -10,7 +10,7 @@
   "theme_color": "#ff4d4d",
   "icons": [
     {
-      "src": "./assets/cave-icon.svg",
+      "src": "./assets/gfit-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
