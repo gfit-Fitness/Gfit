@@ -297,3 +297,12 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
 .agenda-status .gfit-icon{width:16px;height:16px}
 .leader-streak .gfit-icon{width:13px;height:13px;vertical-align:-.18em}
 .client-arrow .gfit-icon{width:16px;height:16px}
+
+
+/* gFit colour psychology: red = action/attention, green = earned progress */
+:root{--gfit-action:#ff4d4d;--gfit-action-hover:#ff7070;--gfit-success:#42c879;--gfit-success-soft:#193b2b;--gfit-success-text:#9be8b8}
+.btn-lime{background:var(--gfit-action);color:#10120f}.btn-lime:hover{background:var(--gfit-action-hover)}
+.big-number{color:var(--gfit-success)}.bars i{background:#914044}.bars i:nth-child(5n){background:var(--gfit-success)}
+.mini-icon,.streak-icon{background:var(--gfit-success-soft);color:var(--gfit-success-text)}
+.preview-pill{color:var(--gfit-success-text);border-color:#42c87955}.week-dots .active{background:var(--gfit-success);color:#10120f}
+.ticker{background:var(--gfit-action)}.play{background:var(--gfit-action)}
