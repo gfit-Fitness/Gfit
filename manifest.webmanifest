@@ -1,6 +1,6 @@
 {
-  "name": "CAVE — Personal Training",
-  "short_name": "CAVE",
+  "name": "gFit — Personal Training",
+  "short_name": "gFit",
   "description": "Ancient foundations. Modern science. Personal training by Ganesh.",
   "start_url": "./client.html",
   "scope": "./",
