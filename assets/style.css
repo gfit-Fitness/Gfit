@@ -426,3 +426,26 @@ body{background:radial-gradient(ellipse at 78% 8%,#6d302522 0,transparent 35%),r
 .join-section{background:#d65a49;color:#170f0e}.join-section .eyebrow{color:#311815}.join-section p,.join-inner>small{color:#3c211d}.join-section h2 span{color:#f8e9d9}
 .btn-lime{background:#d65a49;color:#fff}.btn-lime:hover{background:#ed7562}.ticker{background:#d65a49}
 @media(max-width:760px){.origin-section{grid-template-columns:1fr;gap:18px;padding-top:65px;padding-bottom:70px}.origin-mark{height:230px;order:0}.origin-mark:before{width:180px;height:205px}.origin-mark:after{font-size:112px}.origin-mark span{width:130px;height:150px;top:42px}.origin-copy h2{font-size:43px}}
+
+
+/* CAVE landing refresh: clear foundational-training language and phone-safe icons */
+.origin-mark{background:radial-gradient(ellipse at 50% 70%,#9a563522,transparent 60%)}
+.origin-mark:before{border-radius:48% 48% 8px 8px;transform:rotate(-5deg)}
+.origin-mark:after{font-size:145px;letter-spacing:-12px}
+.origin-copy h2{max-width:620px}
+.hero h1{max-width:620px}
+.hero-lede{max-width:490px}
+.icon-slot{display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.icon-slot .gfit-icon{width:15px;height:15px}
+.session-check .gfit-icon{width:15px;height:15px;vertical-align:middle}
+.plan-float-icon .gfit-icon{width:16px;height:16px}
+.modal-close .gfit-icon{width:18px;height:18px}
+.step-icon{display:flex;align-items:center}
+@media(max-width:760px){
+  .hero h1{font-size:clamp(47px,12vw,68px);letter-spacing:-2.8px;line-height:1.02}
+  .hero-lede{font-size:14px;line-height:1.8}
+  .hero-actions{flex-wrap:wrap;gap:16px}
+  .origin-copy h2{font-size:clamp(38px,10vw,48px);letter-spacing:-2px}
+  .origin-triad{gap:10px}
+  .icon-slot .gfit-icon{width:14px;height:14px}
+}
