@@ -102,3 +102,21 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 
 .remove-client-btn{border:1px solid #713c3c;background:#251717;color:#ffaaa5;border-radius:5px;padding:7px 9px;font-size:9px;font-weight:800;letter-spacing:.3px;cursor:pointer;flex:0 0 auto}.remove-client-btn:hover{background:#472020;border-color:#ff7777}.remove-client-btn:disabled{opacity:.5;cursor:wait}.client-row{gap:9px}.client-person{flex:1}
 @media(max-width:580px){.remove-client-btn{padding:8px 7px;font-size:9px;min-height:36px}}
+
+
+/* Searchable exercise library picker */
+.exercise-picker-row{position:relative;align-items:start}
+.exercise-search-wrap{position:relative;min-width:0}
+.exercise-search-wrap .exercise-search{width:100%;min-width:0}
+.exercise-results{position:absolute;z-index:30;top:calc(100% + 5px);left:0;right:0;max-height:280px;overflow:auto;background:#171b18;border:1px solid #3a5143;border-radius:9px;box-shadow:0 14px 35px #0008;padding:5px}
+.exercise-results[hidden],.exercise-picked[hidden]{display:none}
+.exercise-result{display:flex;width:100%;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:transparent;border:0;border-radius:6px;padding:9px 10px;color:var(--text);cursor:pointer}
+.exercise-result:hover,.exercise-result:focus{background:#203629;outline:none}
+.exercise-result strong{font-size:12px}.exercise-result small{font-size:10px;color:#a0cbb0}
+.exercise-no-result{display:grid;gap:6px;padding:11px;color:var(--text);font-size:11px}
+.exercise-no-result span{color:var(--muted)}
+.add-missing-exercise{justify-self:start;border:1px solid #55d98b70;border-radius:6px;padding:7px 9px;background:#193b2b;color:#a0f0bd;font-weight:700;cursor:pointer}
+.exercise-picked{display:flex;flex-wrap:wrap;gap:5px 10px;padding:7px 2px;color:#a0f0bd;font-size:10px}
+.exercise-picked p{flex-basis:100%;margin:2px 0;color:var(--muted);line-height:1.45}
+.exercise-picked a{color:#a0f0bd;text-decoration:underline}
+@media(max-width:580px){.exercise-picker-row{grid-template-columns:minmax(0,1fr) 54px 60px 60px 30px}.exercise-results{max-height:220px}}
