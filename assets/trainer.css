@@ -99,3 +99,6 @@ button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
 .selected-workout .completed,.calendar-plan .done{color:#8bf0b0}
 .primary-btn{background:#ff4d4d;color:#fff}
 .exercise-row:focus-within,.inline-form input:focus,.workout-form input:focus,.workout-form select:focus,.workout-form textarea:focus,.exercise-form input:focus,.exercise-form textarea:focus,.exercise-row input:focus,.exercise-row select:focus{border-color:#55d98b80}
+
+.remove-client-btn{border:1px solid #713c3c;background:#251717;color:#ffaaa5;border-radius:5px;padding:7px 9px;font-size:9px;font-weight:800;letter-spacing:.3px;cursor:pointer;flex:0 0 auto}.remove-client-btn:hover{background:#472020;border-color:#ff7777}.remove-client-btn:disabled{opacity:.5;cursor:wait}.client-row{gap:9px}.client-person{flex:1}
+@media(max-width:580px){.remove-client-btn{padding:8px 7px;font-size:9px;min-height:36px}}
