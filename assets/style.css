@@ -405,11 +405,11 @@ body{background:radial-gradient(ellipse at 78% 9%,#42191c55 0,transparent 32%),v
 }
 
 
-/* CAVE identity — ancient foundations, modern science */
-:root{--lime:#e65a4f;--gfit-green:#e65a4f;--gfit-green-bright:#ff9a82;--gfit-green-deep:#48221e;--gfit-green-soft:#2a1b19;--cave-stone:#c8b8a2;--cave-rust:#d65a49}
+/* gFit identity — foundational strength, modern coaching */
+:root{--lime:#e65a4f;--gfit-green:#e65a4f;--gfit-green-bright:#ff9a82;--gfit-green-deep:#48221e;--gfit-green-soft:#2a1b19;--gfit-stone:#c8b8a2;--gfit-rust:#d65a49}
 body{background:radial-gradient(ellipse at 78% 8%,#6d302522 0,transparent 35%),radial-gradient(ellipse at 8% 55%,#b79a7810 0,transparent 35%),#0c0d0f}
-.topbar{background:#0c0d0fe8}.brand-mark{background:var(--cave-rust);color:#fff;border-radius:5px 5px 11px 11px;box-shadow:0 0 25px #d65a4933}
-.dot,.lime-text,h1 span,h2 span{color:var(--cave-rust)}
+.topbar{background:#0c0d0fe8}.brand-mark{background:var(--gfit-rust);color:#fff;border-radius:5px 5px 11px 11px;box-shadow:0 0 25px #d65a4933}
+.dot,.lime-text,h1 span,h2 span{color:var(--gfit-rust)}
 .hero:after{content:"";position:absolute;z-index:-1;right:7%;top:15%;width:390px;height:390px;border:1px solid #c8b8a218;border-radius:48% 52% 42% 58%;transform:rotate(-24deg);box-shadow:inset 0 0 80px #c8b8a208,0 0 90px #d65a4908;pointer-events:none}
 .hero h1 .science-word{color:#e87966;text-shadow:0 0 28px #d65a4920}
 .hero h1 .science-word:after{background:linear-gradient(90deg,transparent,#e87966,#d8bda5,transparent);filter:drop-shadow(0 0 7px #d65a4980)}
@@ -428,7 +428,7 @@ body{background:radial-gradient(ellipse at 78% 8%,#6d302522 0,transparent 35%),r
 @media(max-width:760px){.origin-section{grid-template-columns:1fr;gap:18px;padding-top:65px;padding-bottom:70px}.origin-mark{height:230px;order:0}.origin-mark:before{width:180px;height:205px}.origin-mark:after{font-size:112px}.origin-mark span{width:130px;height:150px;top:42px}.origin-copy h2{font-size:43px}}
 
 
-/* CAVE landing refresh: clear foundational-training language and phone-safe icons */
+/* gFit landing refresh: clear foundational-training language and phone-safe icons */
 .origin-mark{background:radial-gradient(ellipse at 50% 70%,#9a563522,transparent 60%)}
 .origin-mark:before{border-radius:48% 48% 8px 8px;transform:rotate(-5deg)}
 .origin-mark:after{font-size:145px;letter-spacing:-12px}
